@@ -297,4 +297,19 @@ By contributing, you agree that:
 
 ---
 
+## Acknowledgements
+
+This project is built with and powered by:
+
+### Google Gemini
+The foundation of this project relies on **Google Gemini** and the Google AI ecosystem. Gemini's multimodal capabilities, multilingual support, and contextual understanding make it uniquely suited for solving real-world Indian household challenges. Special thanks to the Google AI team for making these powerful tools accessible through Google AI Studio and the Gemini API.
+
+### Anthropic Claude
+This documentation and project structure were collaboratively developed with **Claude** (Anthropic), demonstrating the potential of AI-assisted content creation and technical writing. Claude's ability to understand context, provide thoughtful suggestions, and maintain consistency throughout large documents has been invaluable in creating comprehensive resources.
+
+### Open Source Community
+We acknowledge the broader AI and open source community whose tools, libraries, and shared knowledge make projects like this possible.
+
+---
+
 **Thank you for helping make AI accessible and practical for Indian households!**
